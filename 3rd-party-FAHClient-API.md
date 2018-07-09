@@ -92,7 +92,7 @@ symbols of this syntax have the following meaning:
  | ------- | ------------------------------------------------------ |
  | ``[]``  | Everything between square brackets is optional.        |
  | ``<>``  | Everything between angle brackets is required.         |
- | ``|``   | A bar means **or**.                                    |
+ | ``\|``  | A bar means **or**.                                    |
  | ``...`` | Ellipsis mean the preceding arguments may be repeated. |
 
 # Setting and Saving Configuration Options
