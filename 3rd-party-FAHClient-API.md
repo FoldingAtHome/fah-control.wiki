@@ -187,14 +187,14 @@ content because the return character is escaped as ``\n``.
 
 ## Parsing PyON Content
 PyON stands for Python Object Notation.  It is a subset of Python's native data
-language and a subset of [http://en.wikipedia.org/wiki/JSON JSON](JavaScript
-Object Notation) with a few exceptions.  PyON differs from JSON two ways.
+language and a subset of [JavaScript
+Object Notation](http://en.wikipedia.org/wiki/JSON) with a few exceptions.  PyON differs from JSON two ways.
 ``None`` is used instead of ``null`` and boolean values start with an uppercase letter as in Python.  E.g. ``True`` and ``False``.
 
 Most of the client commands do not use boolean or None/null values so nearly all
 data returned by the client can be parsed with a JSON parser.  JSON parsers are
 available for many different languages.  A list of available parsers can be
-found here [http://www.json.org/]
+found at the [bottom of json.org](http://www.json.org/)
 
 In Python the content can be parsed with the following code:
 
